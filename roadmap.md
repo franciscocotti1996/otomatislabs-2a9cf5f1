@@ -20,3 +20,11 @@ Browser checks and all 19 targeted tests pass. Preview build reports build OK af
 - [x] Verify rendered images on mobile and desktop and run existing tests.
 
 Verified /es and /en at 320, 390, 768 and 1280 px: optimized assets load and no horizontal overflow. Local verification forwards asset requests to the hosted CDN because bare Vite does not serve /__l5e/. All 19 existing targeted tests pass. Largest WebP variants total 150,548 bytes versus 446,901 bytes for original sources (66.3% smaller); this is file-size reduction, not a measured visitor speed improvement.
+
+# Hero headline and subtitle copy
+
+- [x] Replace the Hero H1 with "Hacé crecer tu negocio con agentes de IA." (ES) / "Grow your business with AI agents." (EN), highlighting "agentes de IA." / "AI agents." in the existing primary teal.
+- [x] Replace the Hero subtitle with the new copy in both languages, keeping typography, palette, breadcrumb, buttons and all other sections untouched.
+- [x] Verify line composition and highlight color on /es and /en at 320, 390, 768 and 1280 px, and run the existing tests.
+
+Verified /es and /en at 320, 390, 768 and 1280 px: headline breaks evenly, highlight uses the same text-primary teal, breadcrumb and both CTAs unchanged, no horizontal overflow. All 20 existing tests pass.
