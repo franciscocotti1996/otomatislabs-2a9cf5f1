@@ -23,10 +23,14 @@ const HeroSection = () => {
         <div className="hero-intro grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-6 lg:gap-12 items-center">
           <div className="min-w-0">
             <p className="font-heading text-sm font-semibold text-primary mb-5">Otomatis Labs <span className="text-muted-foreground font-normal">/ {t.hero.badge}</span></p>
-            <h1 id="hero-title" className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl xl:text-6xl leading-[1.15] mb-6 max-w-2xl">
-              {t.hero.titleA}{" "}
-              <span className="text-primary">{t.hero.titleB}</span>{" "}
-              {t.hero.titleC}
+            <h1
+              id="hero-title"
+              className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl xl:text-6xl leading-[1.15] mb-6 max-w-2xl text-balance"
+            >
+              <span className="block">{t.hero.titleA}</span>
+              <span className="block">
+                {t.hero.titleB} <span className="text-primary">{t.hero.titleC}</span>
+              </span>
             </h1>
 
             <p className="text-muted-foreground text-base md:text-lg max-w-xl mb-8 leading-relaxed">
