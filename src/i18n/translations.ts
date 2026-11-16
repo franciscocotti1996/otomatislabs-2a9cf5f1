@@ -12,11 +12,11 @@ const es = {
   },
   hero: {
     badge: "Chatbots & Agentes de IA",
-    titleA: "Convertí conversaciones en",
-    titleB: "ventas",
-    titleC: "y procesos automatizados.",
+    titleA: "Hacé crecer tu negocio",
+    titleB: "con",
+    titleC: "agentes de IA.",
     subtitle:
-      "Diseñamos chatbots y agentes de IA para empresas que quieren vender más, atender mejor y automatizar tareas. Conectamos las conversaciones con los sistemas de tu negocio para liberar tiempo de tu equipo.",
+      "Diseñamos soluciones de inteligencia artificial que automatizan tareas, optimizan la atención al cliente y potencian tus ventas. Integramos nuestros agentes con los sistemas de tu empresa para que puedas enfocarte en lo que realmente importa.",
     imgAlt: "Profesional usando chatbot en smartphone",
     cta: "Hablemos de tu proyecto",
     secondaryCta: "Explorá los agentes de IA",
@@ -443,11 +443,11 @@ const en: typeof es = {
   },
   hero: {
     badge: "Chatbots & AI Agents",
-    titleA: "Turn conversations into",
-    titleB: "sales",
-    titleC: "and automated processes.",
+    titleA: "Grow your business",
+    titleB: "with",
+    titleC: "AI agents.",
     subtitle:
-      "We design chatbots and AI agents for businesses that want to sell more, improve customer support and automate tasks. We connect conversations with your business systems to give your team time back.",
+      "We design AI solutions that automate tasks, improve customer support and boost your sales. We integrate our agents with your company’s systems so you can focus on what really matters.",
     imgAlt: "Professional using a chatbot on a smartphone",
     cta: "Let’s talk about your project",
     secondaryCta: "Explore AI agents",
