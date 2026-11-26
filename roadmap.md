@@ -36,3 +36,11 @@ Verified /es and /en at 320, 390, 768 and 1280 px: headline breaks evenly, highl
 - [x] Confirm the app code is byte-identical to the published commit and that the existing tests still pass.
 
 The newer Hero (2026-11-16) stays recoverable from the History tab or the revert button on that chat message.
+
+# Hero title and subtitle copy (2026-11-26)
+
+- [x] Replace the Hero H1 with "Hacé crecer tu negocio con agentes de IA." (ES) / "Grow your business with AI agents." (EN), keeping the teal highlight on "agentes de IA." / "AI agents.".
+- [x] Replace the Hero subtitle with the new copy in both languages, leaving badge, photo, CTA and channel icons untouched.
+- [x] Verify both routes at 320, 390, 768 and 1280 px and run the existing tests.
+
+Verified /es and /en at 320, 390, 768 and 1280 px: headline and highlight render as intended, subtitle is the new copy, badge/photo/CTA/channels unchanged, no horizontal overflow. All 20 existing tests pass.

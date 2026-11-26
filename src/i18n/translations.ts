@@ -12,11 +12,11 @@ const es = {
   },
   hero: {
     badge: "Chatbots & Agentes de IA",
-    titleA: "Automatiza la relación con tus clientes con",
-    titleB: "chatbots multicanal",
-    titleC: "potenciados por IA.",
+    titleA: "Hacé crecer tu negocio con",
+    titleB: "agentes de IA.",
+    titleC: "",
     subtitle:
-      "En Otomatis Labs diseñamos chatbots multicanal y agentes de IA autónomos que automatizan atención, ventas y operaciones para que tu equipo se enfoque en lo que realmente importa.",
+      "Diseñamos soluciones de inteligencia artificial que automatizan tareas, optimizan la atención al cliente y potencian tus ventas. Integramos nuestros agentes con los sistemas de tu empresa para que puedas enfocarte en lo que realmente importa.",
     imgAlt: "Profesional usando chatbot en smartphone",
     cta: "Contactar",
     channels: { whatsapp: "WhatsApp", web: "Webchat", app: "Chat en App", ig: "Instagram", msg: "Messenger" },
@@ -438,11 +438,11 @@ const en: typeof es = {
   },
   hero: {
     badge: "Chatbots & AI Agents",
-    titleA: "Automate the relationship with your customers with",
-    titleB: "multichannel chatbots",
-    titleC: "powered by AI.",
+    titleA: "Grow your business with",
+    titleB: "AI agents.",
+    titleC: "",
     subtitle:
-      "At Otomatis Labs we design multichannel chatbots and autonomous AI agents that automate support, sales and operations so your team can focus on what really matters.",
+      "We design artificial intelligence solutions that automate tasks, optimize customer service and boost your sales. We integrate our agents with your company's systems so you can focus on what really matters.",
     imgAlt: "Professional using a chatbot on a smartphone",
     cta: "Contact us",
     channels: { whatsapp: "WhatsApp", web: "Webchat", app: "Chat in App", ig: "Instagram", msg: "Messenger" },
