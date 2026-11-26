@@ -13,6 +13,7 @@ import ConversationalCommerceSection from "@/components/ConversationalCommerceSe
 import ProcessSection from "@/components/ProcessSection";
 import UseCasesSection from "@/components/UseCasesSection";
 
+import SolutionRecommender from "@/components/SolutionRecommender";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
 import LinkedInSection from "@/components/LinkedInSection";
@@ -80,6 +81,7 @@ const Index = () => {
       <StatsSection />
       <SolutionsSection />
       <AIAgentsSection />
+      <SolutionRecommender />
       <ServicesSection />
       <ConversationalCommerceSection />
       <ProcessSection />
