@@ -28,3 +28,11 @@ Verified /es and /en at 320, 390, 768 and 1280 px: optimized assets load and no 
 - [x] Verify line composition and highlight color on /es and /en at 320, 390, 768 and 1280 px, and run the existing tests.
 
 Verified /es and /en at 320, 390, 768 and 1280 px: headline breaks evenly, highlight uses the same text-primary teal, breadcrumb and both CTAs unchanged, no horizontal overflow. All 20 existing tests pass.
+
+# Revert to the published version
+
+- [x] Restore the Hero to the state published on 2026-11-11 (commit 9b31936): old headline, subtitle, CTA, channel icons and photo.
+- [x] Remove the conceptual diagram files added afterwards (HeroAgentVisual.tsx, hero.css) and the AGENTS.md rule that depended on them.
+- [x] Confirm the app code is byte-identical to the published commit and that the existing tests still pass.
+
+The newer Hero (2026-11-16) stays recoverable from the History tab or the revert button on that chat message.
